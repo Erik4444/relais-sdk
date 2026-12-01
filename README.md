@@ -79,11 +79,11 @@ tighten routing beyond what the body implies.
 - **Is**: the wire types (`SelectionPolicy`, score breakdowns, stream events)
   and a thin, dependency-free client for chat + streaming (SSE).
 - **Isn't**: a UI framework. Rendering an event stream into chat bubbles is
-  your app's job — the Viere Platform keeps its own display layer on top of
+  your app's job — the Viere Plattform keeps its own display layer on top of
   this SDK, and yours will look different.
 
 ## Status
 
-Extracted from the Viere Platform monorepo (2026-07) on the way to a
+Extracted from the Viere Plattform monorepo (2026-07) on the way to a
 standalone release. API surface is small and stable; expect additive changes
 around the selection trace as Relais grows.
